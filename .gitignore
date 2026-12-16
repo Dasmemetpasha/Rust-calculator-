@@ -1,0 +1,13 @@
+# Rust build artifacts
+/target/
+**/*.rs.bk
+
+# Local calculator runtime & atomic temp files
+history.json
+*.tmp
+.*.tmp
+
+# OS / Editor files
+.DS_Store
+.vscode/
+.idea/
